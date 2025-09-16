@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Grid with Labels</title>
+  <style>
+    .main-box {
+      display: flex;
+      flex-wrap: wrap;
+      width: 600px;
+      height: 400px;
+      border: 2px solid black;
+      margin: 20px auto;
+      font-family: sans-serif;
+    }
+
+    .sub-box {
+      width: 33.33%;
+      height: 50%;
+      box-sizing: border-box;
+      border: 1px solid #333;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      position: relative;
+    }
+
+    .inner-box {
+      border: 1px solid #999;
+      background-color: #f0f0f0;
+    }
+
+    .label {
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      font-size: 14px;
+      font-weight: bold;
+      background: rgba(255,255,255,0.8);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="main-box">
+  <div class="sub-box"><div class="label">Part 1</div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+  </div>
+  <div class="sub-box"><div class="label">Part 2</div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+  </div>
+  <div class="sub-box"><div class="label">Part 3</div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+  </div>
+  <div class="sub-box"><div class="label">Part 4</div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+  </div>
+  <div class="sub-box"><div class="label">Part 5</div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+  </div>
+  <div class="sub-box"><div class="label">Part 6</div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+    <div class="inner-box"></div>
+  </div>
+</div>
+
+</body>
+</html>
